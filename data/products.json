@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Plaset urvin",
+    "price": 200000,
+    "description": "Zo'r qulay vayeg'iladigan",
+    "photoFileId": "AgACAgIAAxkBAAICtGscM0HIpkrpaHyAu9nEHQZv729hAALWJGsb3qjgSEDz88DZUzLIAQADAgADeQADPQQ",
+    "videoFileId": null,
+    "code": "PL-002",
+    "id": 1797010667386
+  },
+  {
+    "name": "plaset tokqaychi",
+    "price": 100000,
+    "description": "zo'r qaychi mustahkam va amyombop",
+    "photoFileId": "AgACAgIAAxkBAAIDC2scPU_s7H87_m2GzHAkmy8eOQVOAAIDJWsb3qjgSMOFsG2HjglyAQADAgADeQADPQQ",
+    "videoFileId": "BAACAgIAAxkBAAIDDWscPV6DxxxUOmoaO1QmP5O1o9aKAALRrAAC3qjgSHZSh2X_faJ7PQQ",
+    "code": "PL-003",
+    "id": 1797012948436
+  }
+]

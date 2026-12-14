@@ -1,0 +1,44 @@
+[
+  {
+    "orderCode": "ORD-67264843",
+    "customerName": "Plaset tools",
+    "telegramId": "7734006587",
+    "username": "",
+    "phone": "+998770118015",
+    "address": "uchtepa tumani",
+    "productName": "plaset tokqaychi",
+    "productCode": "PL-001",
+    "quantity": 10,
+    "price": 600000,
+    "total": 6000000,
+    "date": "11/12/2026, 10:34:24"
+  },
+  {
+    "orderCode": "ORD-75208886",
+    "customerName": "Plaset tools",
+    "telegramId": "7734006587",
+    "username": "",
+    "phone": "998770118015",
+    "address": "Uchtepa tumani",
+    "productName": "plaset tools tokqaychi",
+    "productCode": "PL-001",
+    "quantity": 12,
+    "price": 60000,
+    "total": 720000,
+    "date": "11/12/2026, 12:46:48"
+  },
+  {
+    "orderCode": "ORD-95387397",
+    "customerName": "Akmal",
+    "telegramId": "285139642",
+    "username": "",
+    "phone": "998935931280",
+    "address": "Uchtepa",
+    "productName": "plaset tools tokqaychi",
+    "productCode": "PL-001",
+    "quantity": 1,
+    "price": 60000,
+    "total": 60000,
+    "date": "11/12/2026, 18:23:07"
+  }
+]
